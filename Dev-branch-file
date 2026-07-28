@@ -1,0 +1,10 @@
+1. Now that you made a new branch, you can have this new file created where you can input all your code
+2. Save when ready and commit on Github Desktop with description
+3. Publish branch so it shows up on Github now. Refresh Github to see it. Create a pull request there -> "Compare and pull request" -> name it and give description of why you're pulling this -> "Create Pull Request"
+4. Go to reviewers in the Pull Request and gear icon to add reviewers. 
+5. REVIEWER POV IN PULL REQUEST SENT TO THEM: Now reviewer can go in and take a look at code. Can put comments, etc... back and forth. Commits tab to see progression of changes. 
+6. Files changed tab to see changes. In this tab, they can click "Review changes" when ready -> leave a comment in Write -> select approve bubble -> "Submit Review"
+7. Pull request tab will show approval. Now Merge Pull Request -> "Squash and Merge" -> Confirm squash and merge 
+
+POV Dev Brand File Creator:
+1. Once merged, the Github Desktop hasn't reflected the Github changes. Click Fetch Origin to get the changes into Github Desktop. "Pull Origin" now to update the Github Desktop and VS Code with changes. 
